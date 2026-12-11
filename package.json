@@ -1,0 +1,10 @@
+{
+  "name": "monkey-mayhem-vr",
+  "version": "1.0.0",
+  "description": "Monkey Mayhem VR - WebXR arm-swinging monkey shooter with room codes, friends and voice chat",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
